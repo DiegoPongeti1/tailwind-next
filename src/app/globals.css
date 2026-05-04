@@ -7,4 +7,6 @@
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
   --color-diego: red;
+  --font-MaxWidth: 900; 
+  --MaxWidth: 900
 }
